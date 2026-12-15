@@ -91,3 +91,5 @@ footer{background:#fff;color:#66645e;border-color:#dedbd3}
 .topbar nav.open{background:#fff;color:#191919}
 .menu-toggle{color:#191919!important}
 @media(max-width:760px){.topbar nav.open{background:#fff}.topbar nav.open a{color:#191919}.hero{background:#f7f6f2}.intro,.contact{background:#fff}.services{background:#252525}}
+.topbar .brandline>.brand-type,.topbar .brandline>.brand-type a{color:#191919}
+.topbar .brandline>.brand-type i{color:#f5a900}
