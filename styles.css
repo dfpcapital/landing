@@ -38,3 +38,5 @@
 .brandline .brand-type a{font:inherit;letter-spacing:inherit;color:inherit;text-transform:inherit}.brandline .brand-type a:hover{color:#d98200}.brandline .brand-type i{padding:0 3px}
 
 .brandline .brand-type{text-transform:uppercase;display:flex;align-items:center;gap:3px;white-space:nowrap}.brandline .brand-type a{text-transform:uppercase;font:inherit;letter-spacing:inherit}
+.brandline{flex-wrap:nowrap;white-space:nowrap;min-width:max-content}
+.brandline .brand-type{flex-wrap:nowrap}
