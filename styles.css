@@ -53,3 +53,10 @@
 .right{flex:0 0 auto;margin-left:0;gap:18px}
 @media(max-width:1120px){.topbar nav,.nav-phone{display:none}.menu-toggle{display:block;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer}.right{margin-left:auto}}
 @media(max-width:760px){.topbar{height:70px;padding:0 16px;gap:8px}.brandline{gap:7px}.brandline .brand-logo{width:45px;height:36px}.brandline .brand-type{font-size:6px;letter-spacing:.25px;gap:3px}.right{gap:8px}.languages{gap:0}.languages button{font-size:9px;padding:5px 4px}.menu-toggle{font-size:18px}}
+/* Lock the logo and complete brand signature side by side. */
+.topbar .brandline{display:grid!important;grid-template-columns:72px max-content;grid-template-rows:1fr;align-items:center;column-gap:14px;flex:0 0 auto;min-width:max-content;white-space:nowrap}
+.topbar .brandline>.brand{grid-column:1;grid-row:1;width:72px;height:52px;display:flex;align-items:center;justify-content:center}
+.topbar .brandline>.brand .brand-logo{width:72px;height:52px;object-fit:contain}
+.topbar .brandline>.brand-type{grid-column:2;grid-row:1;display:flex!important;align-items:center;justify-content:flex-start;align-self:center;white-space:nowrap;flex-wrap:nowrap;gap:6px;margin:0;font:700 9px/1 'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase}
+.topbar .brandline>.brand-type a{font:inherit;letter-spacing:inherit;text-transform:uppercase;white-space:nowrap}
+@media(max-width:760px){.topbar .brandline{grid-template-columns:48px max-content;column-gap:8px}.topbar .brandline>.brand,.topbar .brandline>.brand .brand-logo{width:48px;height:38px}.topbar .brandline>.brand-type{font-size:6px;letter-spacing:.25px;gap:3px}}
