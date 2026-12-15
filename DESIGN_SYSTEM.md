@@ -9,14 +9,12 @@ Build a clear, restrained website for an Estonian construction and renovation co
 - **Ink:** `#191919` for text and selected dark surfaces.
 - **Paper:** `#FFFFFF` for the main page and hero background.
 - **White:** `#FFFFFF` for the header and about/contact panels.
-- **Logo yellow:** `#FFA600` for buttons, bullets, small rules, and selected emphasis.
-- **Yellow hover:** `#FFBF3D` for interactive hover states.
-- **Text-safe amber:** `#A85E00` for emphasis text on white.
+- **Logo yellow:** `#F5A900` for buttons, bullets, small rules, selected emphasis, and hover states.
 - **Secondary text:** `#666666` for descriptions and supporting information.
 - **Lines:** `#E2E2E2` for quiet borders and dividers.
 - **Service surface:** `#202020` for the services section only.
 
-Use a crisp white background, black text, and the bright yellow from the supplied DFP mark. Keep the hero and contact areas light, and use charcoal for the services section only. Use yellow consistently for buttons, rules, bullets, and emphasis. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
+Use a crisp white background, black text, and the same yellow from the supplied DFP mark for every accent. Keep the hero and contact areas light, and use charcoal for the services section only. Do not introduce brown or other accent colors, gradients, glow effects, or multicolor decoration.
 
 ## Typography
 
