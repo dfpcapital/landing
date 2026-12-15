@@ -60,3 +60,33 @@
 .topbar .brandline>.brand-type{color:#fff;grid-column:2;grid-row:1;display:flex!important;align-items:center;justify-content:flex-start;align-self:center;white-space:nowrap;flex-wrap:nowrap;gap:6px;margin:0;font:700 9px/1 'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase}
 .topbar .brandline>.brand-type a{font:inherit;letter-spacing:inherit;text-transform:uppercase;white-space:nowrap}
 @media(max-width:760px){.topbar .brandline{grid-template-columns:48px max-content;column-gap:8px}.topbar .brandline>.brand,.topbar .brandline>.brand .brand-logo{width:48px;height:38px}.topbar .brandline>.brand-type{font-size:6px;letter-spacing:.25px;gap:3px}}
+
+/* DFP palette: charcoal, white and construction yellow. */
+:root{--ink:#171717;--paper:#171717;--yellow:#ffad00;--line:#393939;color-scheme:dark}
+html,body{background:#171717;color:#f5f5f3}
+.topbar{background:#171717;color:#f5f5f3}
+.topbar nav a,.brandline .brand-type,.brandline .brand-type a,.nav-phone{color:#f5f5f3}
+.languages button{color:#aaa}
+.languages button.active{color:#fff;border-bottom-color:#ffad00}
+.brandline .brand-type i,.brandline .brand-type a:hover,.brand-services a:hover{color:#ffad00}
+.hero{background:#171717;color:#f5f5f3}
+.hero h1,.hero h1 em{color:#f5f5f3}
+.hero .eyebrow,.hero-note{color:#aaa}
+.hero:after{border-color:#ffad00}
+.hero-content:before,.hero-note .note-line{background:#ffad00}
+.hero-copy{color:#c6c6c3}
+.hero .text-link{color:#f5f5f3;border-color:#646464}
+.button-lime,.button-dark{background:#ffad00;color:#171717}
+.button-lime:hover,.button-dark:hover{background:#ffc247}
+.intro,.contact{background:#1d1d1d;color:#f5f5f3}
+.intro-main p,.intro-aside,.contact-main>p:not(.eyebrow),.contact-details span{color:#bdbdb9}
+.section-label span:first-child,.intro h2 em,.contact h2 em,.big-plus{color:#ffad00}
+.under-link{border-color:#666;color:#f5f5f3}
+.services{background:#101010;color:#f5f5f3}
+.services h2 em,.service:hover,.service b{color:#ffad00}
+.service{border-color:#393939}
+.service>span:nth-of-type(2),.services-head>p{color:#aaa}
+footer{background:#171717;color:#aaa;border-color:#393939}
+.topbar nav.open{background:#171717;color:#fff}
+.menu-toggle{color:#fff!important}
+@media(max-width:760px){.topbar nav.open{background:#171717}.topbar nav.open a{color:#fff}.hero{background:#171717}.intro,.services,.contact{background:#171717}.services{background:#101010}}
