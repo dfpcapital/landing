@@ -1,7 +1,7 @@
 const copy = {
   et: {
-    pageTitle: "DFP Team | Ehitus ja remont Tallinnas",
-    metaDescription: "DFP Team teeb ehitus-, remondi- ja viimistlustöid Tallinnas. Üle 10 aasta kogemust, oma tööriistad ja transport.",
+    pageTitle: "DFP Team | Ehitus ja remont üle Eesti",
+    metaDescription: "DFP Team teeb ehitus-, remondi- ja viimistlustöid üle Eesti. Üle 10 aasta kogemust, oma tööriistad ja transport.",
     navServices: "Teenused",
     navBuild: "EHITUS",
     navDemolition: "LAMMUTUS",
@@ -12,8 +12,8 @@ const copy = {
     navContact: "Kontakt",
     menuOpen: "Ava menüü",
     menuClose: "Sulge menüü",
-    eyebrow: "DFP TEAM <span>·</span> TALLINN",
-    heroTitle: "Ehitus ja remont<br><em>Tallinnas</em>",
+    eyebrow: "DFP TEAM <span>·</span> ÜLE EESTI",
+    heroTitle: "Ehitus ja remont<br><em>üle Eesti</em>",
     heroCopy: "Ehitus-, remondi- ja siseviimistlustööd kogenud meeskonnalt.",
     heroButton: "Räägime sinu projektist <span>↗</span>",
     heroLink: "Vaata teenuseid ↓",
@@ -53,12 +53,12 @@ const copy = {
     phoneLabel: "HELISTA",
     emailLabel: "KIRJUTA",
     locationLabel: "ASUKOHT",
-    location: "Tallinn, Eesti",
+    location: "Üle Eesti",
     backTop: "Tagasi üles ↑"
   },
   ru: {
-    pageTitle: "DFP Team | Строительство и ремонт в Таллине",
-    metaDescription: "DFP Team выполняет строительные, ремонтные и отделочные работы в Таллине. Более 10 лет опыта, собственный инструмент и транспорт.",
+    pageTitle: "DFP Team | Строительство и ремонт по всей Эстонии",
+    metaDescription: "DFP Team выполняет строительные, ремонтные и отделочные работы по всей Эстонии. Более 10 лет опыта, собственный инструмент и транспорт.",
     navServices: "Услуги",
     navBuild: "СТРОИТЕЛЬСТВО",
     navDemolition: "ДЕМОНТАЖ",
@@ -69,8 +69,8 @@ const copy = {
     navContact: "Контакты",
     menuOpen: "Открыть меню",
     menuClose: "Закрыть меню",
-    eyebrow: "DFP TEAM <span>·</span> ТАЛЛИН",
-    heroTitle: "Строительство и ремонт<br><em>в Таллине</em>",
+    eyebrow: "DFP TEAM <span>·</span> ПО ВСЕЙ ЭСТОНИИ",
+    heroTitle: "Строительство и ремонт<br><em>по всей Эстонии</em>",
     heroCopy: "Строительные, ремонтные и отделочные работы опытной командой.",
     heroButton: "Обсудить ваш проект <span>↗</span>",
     heroLink: "Наши услуги ↓",
@@ -110,12 +110,12 @@ const copy = {
     phoneLabel: "ПОЗВОНИТЬ",
     emailLabel: "НАПИСАТЬ",
     locationLabel: "МЕСТОПОЛОЖЕНИЕ",
-    location: "Таллин, Эстония",
+    location: "По всей Эстонии",
     backTop: "Наверх ↑"
   },
   en: {
-    pageTitle: "DFP Team | Construction and renovation in Tallinn",
-    metaDescription: "DFP Team provides construction, renovation and interior finishing in Tallinn. 10+ years of experience, professional tools and own transport.",
+    pageTitle: "DFP Team | Construction and renovation across Estonia",
+    metaDescription: "DFP Team provides construction, renovation and interior finishing across Estonia. 10+ years of experience, professional tools and own transport.",
     navServices: "Services",
     navBuild: "CONSTRUCTION",
     navDemolition: "DEMOLITION",
@@ -126,8 +126,8 @@ const copy = {
     navContact: "Contact",
     menuOpen: "Open menu",
     menuClose: "Close menu",
-    eyebrow: "DFP TEAM <span>·</span> TALLINN",
-    heroTitle: "Construction and renovation<br><em>in Tallinn</em>",
+    eyebrow: "DFP TEAM <span>·</span> ACROSS ESTONIA",
+    heroTitle: "Construction and renovation<br><em>across Estonia</em>",
     heroCopy: "Construction, renovation and interior finishing from an experienced team.",
     heroButton: "Tell us about your project <span>↗</span>",
     heroLink: "Explore services ↓",
@@ -167,7 +167,7 @@ const copy = {
     phoneLabel: "CALL",
     emailLabel: "EMAIL",
     locationLabel: "LOCATION",
-    location: "Tallinn, Estonia",
+    location: "Across Estonia",
     backTop: "Back to top ↑"
   }
 };
