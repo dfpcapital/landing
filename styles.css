@@ -1,12 +1,14 @@
 :root {
   --ink: #191919;
-  --paper: #f7f6f2;
+  --paper: #ffffff;
   --white: #ffffff;
-  --yellow: #f5a900;
-  --muted: #66645e;
-  --line: #dedbd3;
-  --dark: #252525;
-  --dark-line: #4a4a4a;
+  --yellow: #ffa600;
+  --yellow-hover: #ffbf3d;
+  --accent-ink: #a85e00;
+  --muted: #666666;
+  --line: #e2e2e2;
+  --dark: #202020;
+  --dark-line: #414141;
   --content: 1280px;
 }
 
@@ -51,7 +53,7 @@ a:focus-visible, button:focus-visible {
 }
 .brand-logo {
   display: block;
-  width: 76px;
+  width: 92px;
   height: 48px;
   object-fit: contain;
 }
@@ -73,7 +75,7 @@ a:focus-visible, button:focus-visible {
   font-size: 12px;
 }
 .brand-type a { color: var(--ink); }
-.brand-type a:hover { color: #a76e00; }
+.brand-type a:hover { color: var(--accent-ink); }
 .topbar nav {
   display: flex;
   align-items: center;
@@ -83,7 +85,7 @@ a:focus-visible, button:focus-visible {
   font-size: 13px;
 }
 .topbar nav a, .nav-phone { transition: color .18s ease; }
-.topbar nav a:hover, .nav-phone:hover { color: #a76e00; }
+.topbar nav a:hover, .nav-phone:hover { color: var(--accent-ink); }
 .right {
   display: flex;
   align-items: center;
@@ -159,10 +161,12 @@ a:focus-visible, button:focus-visible {
   color: var(--yellow);
   font-style: normal;
 }
+.hero h1 em { color: var(--accent-ink); }
+.services h2 em { color: var(--yellow); }
 .hero-copy {
   max-width: 600px;
   margin: 25px 0 0;
-  color: #55534e;
+  color: #4d4d4d;
   font-size: 16px;
   line-height: 1.7;
 }
@@ -180,11 +184,11 @@ a:focus-visible, button:focus-visible {
   font-weight: 700;
   transition: background .18s ease, transform .18s ease;
 }
-.button:hover { transform: translateY(-2px); background: #ffc247; }
+.button:hover { transform: translateY(-2px); background: var(--yellow-hover); }
 .button span { font-size: 17px; }
 .text-link, .under-link { font-size: 12px; font-weight: 600; }
 .text-link { padding-bottom: 8px; border-bottom: 1px solid #bbb8af; }
-.text-link:hover, .under-link:hover { color: #a76e00; }
+.text-link:hover, .under-link:hover { color: var(--accent-ink); }
 .hero-note {
   position: absolute;
   bottom: 30px;
@@ -192,7 +196,7 @@ a:focus-visible, button:focus-visible {
   display: flex;
   align-items: center;
   gap: 13px;
-  color: #77736b;
+  color: var(--muted);
   font-size: 10px;
   letter-spacing: 1.2px;
 }
@@ -200,12 +204,12 @@ a:focus-visible, button:focus-visible {
 .hero-proof {
   align-self: center;
   padding: 12px 0 12px 28px;
-  border-left: 1px solid #d6d2c9;
+  border-left: 1px solid var(--line);
   animation: proof-enter .7s .12s cubic-bezier(.2,.7,.2,1) both;
 }
 .proof-number {
   margin: 0 0 8px;
-  color: #d89000;
+  color: var(--accent-ink);
   font: 600 clamp(76px, 8vw, 112px)/.82 Manrope, sans-serif;
   letter-spacing: -8px;
 }
@@ -217,7 +221,7 @@ a:focus-visible, button:focus-visible {
   font-weight: 700;
   letter-spacing: 1.2px;
 }
-.proof-rule { height: 1px; margin: 24px 0 18px; background: #d6d2c9; }
+.proof-rule { height: 1px; margin: 24px 0 18px; background: var(--line); }
 .proof-quality { margin: 0 0 8px; font-size: 11px; font-weight: 700; letter-spacing: .8px; }
 .proof-tools { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
 
@@ -240,16 +244,16 @@ a:focus-visible, button:focus-visible {
   letter-spacing: 1.1px;
   text-transform: uppercase;
 }
-.section-label span:first-child { color: #bd7f00; }
+.section-label span:first-child { color: var(--accent-ink); }
 .intro h2, .contact h2 {
   font-size: clamp(48px, 5vw, 68px);
   line-height: 1.06;
   letter-spacing: -3px;
 }
-.intro h2 em, .contact h2 em { color: #bd7f00; }
+.intro h2 em, .contact h2 em { color: var(--accent-ink); }
 .intro-main p, .contact-main > p:not(.eyebrow) {
   max-width: 540px;
-  color: #5f5d57;
+  color: #4d4d4d;
   font-size: 14px;
   line-height: 1.85;
 }
@@ -263,11 +267,11 @@ a:focus-visible, button:focus-visible {
 .intro-aside {
   align-self: end;
   padding: 4px 0 18px 18px;
-  color: #5f5d57;
+  color: #4d4d4d;
   font-size: 12px;
   line-height: 1.8;
 }
-.big-plus { display: block; margin-bottom: 13px; color: #bd7f00; font: 300 32px Manrope, sans-serif; }
+.big-plus { display: block; margin-bottom: 13px; color: var(--accent-ink); font: 300 32px Manrope, sans-serif; }
 
 .services {
   padding: 100px max(9vw, calc((100vw - var(--content)) / 2)) 108px;
@@ -307,11 +311,11 @@ a:focus-visible, button:focus-visible {
   transition: padding .2s ease, color .2s ease;
 }
 .service:last-child { border-bottom: 1px solid var(--dark-line); }
-.service:hover { padding: 0 8px; color: #ffc247; }
+.service:hover { padding: 0 8px; color: var(--yellow-hover); }
 .service-num { color: #aaa7a0; font-size: 11px; }
 .service h3 { margin: 0; font: 500 19px Manrope, sans-serif; letter-spacing: -.3px; }
 .service > span:nth-of-type(2) { color: #c4c1ba; font-size: 12px; }
-.service b { color: #ffc247; font-size: 18px; font-weight: 400; transition: transform .2s ease; }
+.service b { color: var(--yellow-hover); font-size: 18px; font-weight: 400; transition: transform .2s ease; }
 .service:hover b { transform: translate(3px, -2px); }
 
 .contact { padding-top: 112px; padding-bottom: 112px; }
@@ -342,7 +346,7 @@ footer {
   font-size: 11px;
 }
 footer .brand { gap: 10px; }
-footer .brand-logo { width: 56px; height: 34px; }
+footer .brand-logo { width: 76px; height: 40px; }
 footer .brand-type { gap: 5px; font-size: 8px; letter-spacing: .7px; }
 footer .brand-type i { font-size: 10px; }
 footer .footer-socials { display: flex; align-items: center; gap: 20px; }
@@ -366,7 +370,7 @@ footer > a:last-child:hover { color: var(--ink); }
 @media (max-width: 1280px) {
   .topbar { gap: 20px; padding-right: 4vw; padding-left: 4vw; }
   .brandline { gap: 14px; }
-  .brand-logo { width: 66px; }
+  .brand-logo { width: 80px; }
   .brand-type { gap: 6px; font-size: 9px; letter-spacing: .75px; }
   .topbar nav { gap: 18px; }
   .right { gap: 12px; }
@@ -401,7 +405,7 @@ footer > a:last-child:hover { color: var(--ink); }
     align-items: center;
     column-gap: 18px;
     padding: 20px 0 0;
-    border-top: 1px solid #d6d2c9;
+    border-top: 1px solid var(--line);
     border-left: 0;
   }
   .proof-number { grid-column: 1; grid-row: 1 / span 3; font-size: 76px; }
@@ -413,7 +417,7 @@ footer > a:last-child:hover { color: var(--ink); }
 @media (max-width: 760px) {
   .topbar { min-height: 72px; padding: 0 5%; gap: 10px; }
   .brandline { gap: 9px; }
-  .brand-logo { width: 58px; height: 40px; }
+  .brand-logo { width: 68px; height: 40px; }
   .brand-type { gap: 4px; font-size: 7px; letter-spacing: .3px; }
   .right { gap: 8px; }
   .languages button { padding: 6px 4px; font-size: 9px; }
