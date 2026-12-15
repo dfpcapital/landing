@@ -23,3 +23,14 @@
 .topbar nav{margin-left:auto}
 .right{margin-left:28px;flex-shrink:0}
 @media(max-width:980px) and (min-width:761px){.topbar{padding:0 3%}.brand-logo{width:64px}.brand-services{margin-left:18px;gap:12px}.brand-type{font-size:7px;letter-spacing:.8px}.topbar nav{gap:20px}.right{margin-left:18px;gap:14px}}
+.brandline{display:flex;align-items:center;flex:0 0 auto;white-space:nowrap}
+.brandline .brand{gap:12px;flex:0 0 auto}
+.brandline .brand-services{display:flex;align-items:center;gap:14px;margin:0 0 0 12px;white-space:nowrap;font-size:12px;font-weight:600}
+.brandline .brand-services a{color:var(--ink)}
+.brandline .brand-services a:hover{color:#d98200}
+.brandline .brand-services a:first-child:before{content:"•";color:#ff9d00;margin-right:12px}
+.topbar{justify-content:space-between}
+.topbar nav{margin-left:auto}
+.right{margin-left:28px}
+@media(max-width:980px) and (min-width:761px){.topbar{padding:0 3%}.brandline .brand-logo{width:58px}.brandline .brand-type{font-size:7px;letter-spacing:.7px}.brandline .brand-services{font-size:10px;gap:9px;margin-left:8px}.brandline .brand-services a:first-child:before{margin-right:8px}.topbar nav{gap:16px}.right{margin-left:14px;gap:10px}}
+@media(max-width:760px){.brandline .brand-services{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-left:10px;font-size:9px}.brandline .brand-services a:first-child:before{content:"";margin:0}.brandline .brand{gap:8px}.brandline .brand-logo{width:56px;height:34px}.brandline .brand-type{font-size:6px;letter-spacing:.2px}}
