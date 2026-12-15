@@ -6,14 +6,16 @@ Build a clear, restrained website for an Estonian construction and renovation co
 
 ## Brand colors
 
-- **Ink:** `#171717` for the site background, dark surfaces, and primary dark surfaces.
-- **Paper:** `#FFFFFF` for primary text and light surfaces.
-- **Logo yellow:** `#F5B900` for buttons, bullets, small rules, and selected emphasis.
-- **Yellow hover:** `#D7A000` for interactive hover states.
-- **Secondary text:** `#666666` for descriptions and supporting information.
-- **Lines:** `#DEDEDE` for quiet borders and dividers.
+- **Ink:** `#191919` for text and selected dark surfaces.
+- **Paper:** `#F7F6F2` for the main page and hero background.
+- **White:** `#FFFFFF` for the header and about/contact panels.
+- **Logo yellow:** `#F5A900` for buttons, bullets, small rules, and selected emphasis.
+- **Yellow hover:** `#FFC247` for interactive hover states.
+- **Secondary text:** `#66645E` for descriptions and supporting information.
+- **Lines:** `#DEDBD3` for quiet borders and dividers.
+- **Service surface:** `#252525` for the services section only.
 
-Use black as the overall page background, white for readable text, and yellow for buttons, dividers, and small accents. Keep surfaces mostly black. Use yellow sparingly and consistently. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
+Balance warm paper, white, and charcoal surfaces. Keep the hero and contact areas light, and use charcoal for the services section. Use yellow sparingly and consistently. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
 
 ## Typography
 
@@ -41,7 +43,7 @@ Use black as the overall page background, white for readable text, and yellow fo
 
 ## Hero
 
-- Use a quiet white or black field with strong contrast, clear company/service statement, a short factual description, and one prominent contact action.
+- Use a quiet light field with strong contrast, a clear company/service statement, a short factual description, and one prominent contact action.
 - Do not use a stock photo, decorative gradient, glow, oversized geometric ornament, counter, or animation in the hero unless explicitly requested.
 - Keep the headline professional and proportionate. Give the supporting copy and action room to breathe.
 
