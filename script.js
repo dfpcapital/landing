@@ -57,8 +57,8 @@ const copy = {
     backTop: "Tagasi üles ↑"
   },
   ru: {
-    pageTitle: "DFP Team | Строительство и ремонт в Таллинне",
-    metaDescription: "DFP Team выполняет строительные, ремонтные и отделочные работы в Таллинне. Более 10 лет опыта, собственный инструмент и транспорт.",
+    pageTitle: "DFP Team | Строительство и ремонт в Таллине",
+    metaDescription: "DFP Team выполняет строительные, ремонтные и отделочные работы в Таллине. Более 10 лет опыта, собственный инструмент и транспорт.",
     navServices: "Услуги",
     navBuild: "СТРОИТЕЛЬСТВО",
     navDemolition: "ДЕМОНТАЖ",
@@ -69,8 +69,8 @@ const copy = {
     navContact: "Контакты",
     menuOpen: "Открыть меню",
     menuClose: "Закрыть меню",
-    eyebrow: "DFP TEAM <span>·</span> ТАЛЛИНН",
-    heroTitle: "Строительство и ремонт<br><em>в Таллинне</em>",
+    eyebrow: "DFP TEAM <span>·</span> ТАЛЛИН",
+    heroTitle: "Строительство и ремонт<br><em>в Таллине</em>",
     heroCopy: "Строительные, ремонтные и отделочные работы опытной командой.",
     heroButton: "Обсудить ваш проект <span>↗</span>",
     heroLink: "Наши услуги ↓",
@@ -110,7 +110,7 @@ const copy = {
     phoneLabel: "ПОЗВОНИТЬ",
     emailLabel: "НАПИСАТЬ",
     locationLabel: "МЕСТОПОЛОЖЕНИЕ",
-    location: "Таллинн, Эстония",
+    location: "Таллин, Эстония",
     backTop: "Наверх ↑"
   },
   en: {
