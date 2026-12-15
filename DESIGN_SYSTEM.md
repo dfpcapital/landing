@@ -6,14 +6,14 @@ Build a clear, restrained website for an Estonian construction and renovation co
 
 ## Brand colors
 
-- **Ink:** `#171717` for primary text, dark sections, and primary dark surfaces.
-- **Paper:** `#FFFFFF` for the page background and light surfaces.
+- **Ink:** `#171717` for the site background, dark surfaces, and primary dark surfaces.
+- **Paper:** `#FFFFFF` for primary text and light surfaces.
 - **Logo yellow:** `#F5B900` for buttons, bullets, small rules, and selected emphasis.
 - **Yellow hover:** `#D7A000` for interactive hover states.
 - **Secondary text:** `#666666` for descriptions and supporting information.
 - **Lines:** `#DEDEDE` for quiet borders and dividers.
 
-Keep most surfaces black or white. Use yellow sparingly and consistently. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
+Use black as the overall page background, white for readable text, and yellow for buttons, dividers, and small accents. Keep surfaces mostly black. Use yellow sparingly and consistently. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
 
 ## Typography
 
