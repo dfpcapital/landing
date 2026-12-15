@@ -8,11 +8,12 @@ Build a clear, restrained website for an Estonian construction and renovation co
 
 - **Ink:** `#171717` for primary text, dark sections, and primary dark surfaces.
 - **Paper:** `#FFFFFF` for the page background and light surfaces.
-- **Construction orange:** `#FF9D00` for buttons, bullets, small rules, and selected emphasis.
+- **Logo yellow:** `#F5B900` for buttons, bullets, small rules, and selected emphasis.
+- **Yellow hover:** `#D7A000` for interactive hover states.
 - **Secondary text:** `#666666` for descriptions and supporting information.
 - **Lines:** `#DEDEDE` for quiet borders and dividers.
 
-Keep most surfaces black or white. Use orange sparingly and consistently. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
+Keep most surfaces black or white. Use yellow sparingly and consistently. Do not introduce unrelated accent colors, gradients, glow effects, or multicolor decoration.
 
 ## Typography
 
@@ -34,7 +35,7 @@ Keep most surfaces black or white. Use orange sparingly and consistently. Do not
 
 - Use a centered content width with generous, consistent page gutters.
 - Align section headings, copy, service rows, and contact details to a clear grid.
-- Use simple rectangular buttons with clear labels and a small arrow where useful. Orange is the main action color; dark text on orange, white text on black.
+- Use simple rectangular buttons with clear labels and a small arrow where useful. Yellow is the main action color; dark text on yellow, white text on black.
 - Separate service rows with thin neutral borders. Use hover states only to clarify interactivity.
 - Keep phone and email as direct `tel:` and `mailto:` links.
 
