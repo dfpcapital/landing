@@ -40,3 +40,16 @@
 .brandline .brand-type{text-transform:uppercase;display:flex;align-items:center;gap:3px;white-space:nowrap}.brandline .brand-type a{text-transform:uppercase;font:inherit;letter-spacing:inherit}
 .brandline{flex-wrap:nowrap;white-space:nowrap;min-width:max-content}
 .brandline .brand-type{flex-wrap:nowrap}
+/* Final header layout: keep the complete brand signature beside the logo. */
+.topbar{justify-content:space-between;gap:24px}
+.brandline{flex:0 1 auto;min-width:0;gap:12px;align-items:center}
+.brandline .brand{flex:0 0 auto;gap:0}
+.brandline .brand-logo{width:72px;height:44px}
+.brandline .brand-type{display:flex;flex:0 0 auto;align-items:center;gap:6px;white-space:nowrap;font-family:'DM Sans',sans-serif;font-size:9px;font-weight:700;letter-spacing:1px;line-height:1;text-transform:uppercase}
+.brandline .brand-type i{font-style:normal;color:#ff9d00;padding:0 1px}
+.brandline .brand-type a{font:inherit;letter-spacing:inherit;text-transform:uppercase;color:inherit}
+.brandline .brand-type a:hover{color:#d98200}
+.topbar nav{margin-left:auto;gap:22px;white-space:nowrap}
+.right{flex:0 0 auto;margin-left:0;gap:18px}
+@media(max-width:1120px){.topbar nav,.nav-phone{display:none}.menu-toggle{display:block;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer}.right{margin-left:auto}}
+@media(max-width:760px){.topbar{height:70px;padding:0 16px;gap:8px}.brandline{gap:7px}.brandline .brand-logo{width:45px;height:36px}.brandline .brand-type{font-size:6px;letter-spacing:.25px;gap:3px}.right{gap:8px}.languages{gap:0}.languages button{font-size:9px;padding:5px 4px}.menu-toggle{font-size:18px}}
