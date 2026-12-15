@@ -44,12 +44,13 @@ Balance warm paper, white, and charcoal surfaces. Keep the hero and contact area
 ## Hero
 
 - Use a quiet light field with strong contrast, a clear company/service statement, a short factual description, and one prominent contact action.
-- Do not use a stock photo, decorative gradient, glow, oversized geometric ornament, counter, or animation in the hero unless explicitly requested.
+- Keep the hero free of stock photos and oversized decorative shapes. A small experience proof panel may sit beside the text.
 - Keep the headline professional and proportionate. Give the supporting copy and action room to breathe.
 
 ## Motion and accessibility
 
 - Use motion only to explain state or support navigation. Prefer short opacity or position transitions on small elements.
+- Use a brief entrance for the hero copy and experience panel, a restrained stagger for service rows, and a small arrow movement on hover. Avoid looping motion and scroll parallax.
 - Respect `prefers-reduced-motion`.
 - Maintain keyboard focus visibility, semantic headings, descriptive link labels, and readable contrast.
 - Make language switching work for all visible copy, including header links and service content.
