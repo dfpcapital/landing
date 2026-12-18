@@ -171,6 +171,15 @@ a:focus-visible, button:focus-visible {
   line-height: 1.7;
 }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 30px; }
+.hero-word {
+  width: fit-content;
+  margin: 42px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 5px solid var(--yellow);
+  color: var(--ink);
+  font: 800 clamp(56px, 8vw, 112px)/.9 Manrope, sans-serif;
+  letter-spacing: -.075em;
+}
 .button {
   display: inline-flex;
   align-items: center;
